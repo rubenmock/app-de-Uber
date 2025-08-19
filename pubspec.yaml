@@ -1,0 +1,25 @@
+name: app_uber_prueba_1
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  supabase_flutter: ^2.9.1
+  google_maps_flutter: ^2.5.0 # Para mostrar el mapa
+  firebase_core: ^2.27.0 # Para inicializar Firebase
+  firebase_auth: ^4.17.8 # Para la autenticación de usuarios
+  geolocator: ^11.0.0 # Para obtener la ubicación del dispositivo
+  cloud_firestore: ^4.15.9 # Para la base de datos en tiempo real
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
