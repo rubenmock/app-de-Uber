@@ -167,7 +167,7 @@ class _HomeScreenState extends State<HomeScreen> {
           Image.network(
             // Puedes cambiar esta URL por otra imagen de mapa si lo deseas.
             // Es un placeholder.
-            'https://www.gstatic.com/flutter-onestack-prototype/genui/example_1.jpg',
+            'https://upload.wikimedia.org/wikipedia/commons/4/40/El_cruce_de_las_bandas._Merida..jpg',
             fit: BoxFit.cover,
             width: double.infinity,
             height: double.infinity,
